@@ -1,0 +1,15 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dumbbell Icon -->
+  <rect x="2" y="24" width="8" height="12" rx="2" fill="#FF4D00"/>
+  <rect x="30" y="24" width="8" height="12" rx="2" fill="#FF4D00"/>
+  <rect x="10" y="28" width="20" height="4" rx="1" fill="#1A1A1A"/>
+  
+  <!-- Text: GYM -->
+  <text x="48" y="38" font-family="'Inter', sans-serif" font-size="24" font-weight="800" fill="#1A1A1A">GYM</text>
+  
+  <!-- Text: STACK -->
+  <text x="48" y="55" font-family="'Inter', sans-serif" font-size="16" font-weight="700" fill="#FF4D00" letter-spacing="2">STACK</text>
+  
+  <!-- Accent Line -->
+  <rect x="48" y="42" width="60" height="2" rx="1" fill="#00D9FF"/>
+</svg>
