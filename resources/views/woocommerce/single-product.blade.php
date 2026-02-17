@@ -9,7 +9,7 @@
         {{-- Product Image --}}
         <div class="single-product-image">
           @if (has_post_thumbnail())
-            {!! get_the_post_thumbnail(null, 'large') !!}
+            {!! get_the_post_thumbnail(null, 'large') !!}r
           @else
             <div class="product-placeholder-large">
               <i class="fas fa-box-open"></i>

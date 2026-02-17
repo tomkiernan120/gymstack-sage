@@ -1379,3 +1379,12 @@ body.woocommerce-checkout {
     padding: var(--spacing-sm) var(--spacing-md);
   }
 }
+
+
+.woocommerce .products ul::after,.woocommerce .products ul::before,.woocommerce ul.products::after,.woocommerce ul.products::before {
+  display: none;
+}
+
+.woocommerce-page.columns-3 ul.products li.product, .woocommerce.columns-3 ul.products li.product {
+  width: 100%;
+}

@@ -260,6 +260,8 @@
 .feature-item {
   text-align: center;
   padding: var(--spacing-xl);
+  display: flex;
+  flex-direction: column;
 }
 
 .feature-icon {

@@ -203,16 +203,17 @@ document.addEventListener('DOMContentLoaded', function() {
     
     // Initialize on Document Ready
     $(document).ready(function() {
-    // Initialize all functions
-    initMobileMenu();
-    initSmoothScroll();
-    initStickyHeader();
-    initAjaxAddToCart();
-    initProductGallery();
-    initQuantityInput();
-    initScrollAnimations();
-    initProductFilter();
-    
-    // Update cart count on page load
-    updateCartCount();
+        // Initialize all functions
+        initMobileMenu();
+        initSmoothScroll();
+        initStickyHeader();
+        initAjaxAddToCart();
+        initProductGallery();
+        initQuantityInput();
+        initScrollAnimations();
+        initProductFilter();
+        
+        // Update cart count on page load
+        updateCartCount();
+    });
 });
